@@ -1,0 +1,232 @@
+{
+ "updates": [
+  {
+   "date": "2026-12-21",
+   "companyId": "",
+   "companyName": "",
+   "summary": "構成銘柄を503銘柄（500社）に調整。複数クラス株3社（Alphabet GOOGL/GOOG・Fox FOXA/FOX・News Corp NWSA/NWS）をクラスごとに別枠とし、GOOG・FOX・NWSを追加。銘柄・GICSセクターはDataHub『S&P 500 Companies』constituents.csv（Wikipedia由来、2026-12-19更新）で照合し、AppLovin（コミュニケーション・サービス）・Broadridge Financial Solutions（資本財）・DuPont de Nemours（資本財）のセクターをGICSに合わせて修正。S&P Dow Jones Indices公式リストは直接取得できなかったため、公開リスト2件の照合で代替した旨を明記。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成銘柄500社（503銘柄、複数クラス株3社を統合）を登録。構成銘柄リストはS&P DJI公式リストが取得できなかったため、us500.comのセクター別リスト（2026-12-21時点）を代替として使用し、SharkNinjaのセクターはS&P DJI発表に基づき一般消費財に修正。構成比率上位35社（Apple〜Philip Morris International、合計構成比率約57.5%）に過去3期分の決算データと解説を登録し分析済みとした。金額単位は十億米ドル。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0001",
+   "companyName": "Apple",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0002",
+   "companyName": "Alphabet (Class A/C)",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0003",
+   "companyName": "NVIDIA",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0004",
+   "companyName": "Microsoft",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0005",
+   "companyName": "Amazon.com",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0006",
+   "companyName": "Broadcom",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0007",
+   "companyName": "Meta Platforms",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0008",
+   "companyName": "Tesla",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0009",
+   "companyName": "Berkshire Hathaway",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0010",
+   "companyName": "Eli Lilly",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0011",
+   "companyName": "Walmart",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0012",
+   "companyName": "Micron Technology",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0013",
+   "companyName": "Advanced Micro Devices",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0014",
+   "companyName": "JPMorgan Chase",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0015",
+   "companyName": "Visa",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0016",
+   "companyName": "Exxon Mobil",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0017",
+   "companyName": "Johnson & Johnson",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0018",
+   "companyName": "Mastercard",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0019",
+   "companyName": "Cisco Systems",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0020",
+   "companyName": "AbbVie",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0021",
+   "companyName": "Palantir Technologies",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0022",
+   "companyName": "Costco Wholesale",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0023",
+   "companyName": "Procter & Gamble",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0024",
+   "companyName": "Coca-Cola",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0025",
+   "companyName": "Palo Alto Networks",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0026",
+   "companyName": "Chevron",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0027",
+   "companyName": "Oracle",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0028",
+   "companyName": "GE Aerospace",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0029",
+   "companyName": "Merck",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0030",
+   "companyName": "Home Depot",
+   "summary": "過去3期分（FY2024〜FY2026）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0031",
+   "companyName": "Bank of America",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0032",
+   "companyName": "Intel",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0033",
+   "companyName": "UnitedHealth Group",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0034",
+   "companyName": "Arista Networks",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "sp500-0035",
+   "companyName": "Philip Morris International",
+   "summary": "過去3期分（FY2023〜FY2025）の決算データと解説を登録。"
+  },
+  {
+   "date": "2026-12-21",
+   "companyId": "",
+   "companyName": "",
+   "summary": "サイトの枠を作成。公式構成銘柄リストの取込待ち。"
+  }
+ ]
+}
