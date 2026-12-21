@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S&P500 決算書分析｜決算書分析</title><meta name="description" content="S&P500構成企業の決算書（10-K・10-Q等）を、同じ型で1社ずつ読み込むサイト。">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><div class="wrap"><h1>S&P500 決算書分析</h1><p>S&P500構成企業の決算書（10-K・10-Q等）を、同じ型で1社ずつ読み込むサイト。</p>
+<nav><a href="https://kakeihakase.github.io/kessan-530/">530分野</a><a href="https://kakeihakase.github.io/kessan-nikkei225/">日経225</a><a href="https://kakeihakase.github.io/kessan-sp500/">S&amp;P500</a><a href="https://kakeihakase.github.io/kessan-orukan/">オルカン</a></nav></div></header>
+<main>
+<section class="stats" id="stats"></section>
+<div class="note">構成銘柄503銘柄（500社。Alphabet・Fox・News Corpの複数クラス株はクラスごとに別枠）を登録済みです。S&P Dow Jones Indices公式リストが直接取得できなかったため、銘柄・GICSセクターはDataHub「S&P 500 Companies」constituents.csv（Wikipedia「List of S&P 500 companies」由来、2026-12-19更新）で照合し、並び順・構成比率はus500.com「S&P 500 Companies By Sector」（2026-12-21時点）を代替として使用しています。SharkNinjaのセクターはS&P DJIの発表に基づき一般消費財に修正しています。構成比率上位35社は過去3期分の決算データと解説を登録済みで、残り468枠は構成比率の高い順に登録していきます（Alphabet Class Cは同一発行体のClass A枠で分析済み）。決算数値は10-K等の開示に基づく出典明記の集計から登録し、確認できない項目は省略しています。</div>
+<h2>企業・分野一覧</h2>
+<div class="toolbar"><input id="q" type="search" placeholder="企業名・コード・キーワードで検索">
+<select id="status"><option value="">すべての状態</option><option value="analyzed">分析済み</option><option value="registered">登録済み・未分析</option><option value="empty">枠のみ（未登録）</option></select>
+<select id="group"></select></div>
+<div class="toolbar" style="grid-template-columns:1fr auto"><select id="sort"><option value="default">並び順：登録順</option><option value="analyzed">分析済みを先に</option><option value="name">企業名順</option></select><span class="muted" id="count"></span></div>
+<section id="detail"></section>
+<section class="grid" id="list"><div class="panel">読み込み中…</div></section>
+<p><button id="more" class="secondary hidden">さらに表示</button></p>
+<h2>決算更新履歴</h2><div class="panel"><ul id="updates"></ul></div>
+<h2>読み方の型</h2><div class="panel"><p class="muted">各企業ページは、企業概要／売上高／営業利益・利益率／当期利益／自己資本比率／キャッシュフロー／同業比較／解説／出典の順で統一します。数字は決算短信・有価証券報告書・10-K等の一次資料から登録し、推測で補いません。株価予想・売買推奨は行いません。</p></div>
+</main><footer>データは data/companies.json と data/updates.json で管理します。新しい決算が出たらJSONを更新し、更新履歴に1件追加してください。</footer>
+<script>window.SITE_CONFIG={type:'companies'};</script><script src="assets/app.js"></script></body></html>
