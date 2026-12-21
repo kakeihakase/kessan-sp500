@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-22",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Texas Instruments、RTX、Thermo Fisher Scientific、CrowdStrike、Morgan Stanley、IBM、Caterpillar、Applied Materials、Amgen、Netflix）に過去3期データと解説を登録し分析済みにした。Morgan Stanleyは金融業態のため営業利益を省略、IBMはEBIT相当で表示し注記。"
+  },
+  {
    "date": "2026-12-21",
    "companyId": "",
    "companyName": "",
