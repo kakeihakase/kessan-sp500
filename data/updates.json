@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-23",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Lam Research、Goldman Sachs、Wells Fargo、Linde、Dell Technologies、Walt Disney、GE Vernova、Verizon、American Express、McDonald's）に過去3期データと解説を登録し分析済みにした。Goldman Sachs・Wells Fargo・American Expressは金融業態のため営業利益を省略。Lam Researchは6月期、Dell Technologiesは1月期、Walt Disneyは9月末〜10月初決算、GE Vernovaは2024年スピンオフ前の期を含むため単純比較注意と注記。"
+  },
+  {
    "date": "2026-12-22",
    "companyId": "",
    "companyName": "",
