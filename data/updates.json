@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-24",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（KLA、Gilead Sciences、Amphenol、PepsiCo、Welltower、Citigroup、Abbott Laboratories、Qualcomm、Analog Devices、T-Mobile US）に過去3期データと解説を登録し分析済みにした。Citigroupは金融業態のため営業利益を省略、WelltowerはREITである旨を注記。決算期が12月以外の社は各社に明記。"
+  },
+  {
    "date": "2026-12-23",
    "companyId": "",
    "companyName": "",
