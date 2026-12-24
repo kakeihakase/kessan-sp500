@@ -4375,11 +4375,16 @@
    "name": "NextEra Energy",
    "code": "NEE",
    "group": "公益事業",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは公益事業、構成比率は約0.26%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "電力・再生可能エネルギー発電を手がける米国の公益事業大手で、フロリダの電力事業と風力・太陽光等の発電事業を展開する。S&P500構成比率は約0.26%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2024の235億ドルからFY2025に258億ドルへ増え、営業利益率は31.8%から32.1%へ小幅に上昇したが、FY2023の41.3%には届いていない。純利益は68億ドル、営業CFは125億ドルで純利益を上回った。理由・背景：集計上、売上高はFY2023比でも増加した一方、営業利益はFY2023の102億ドルを下回っており、公益事業として設備投資に伴う資産・負債の規模が大きい（総資産2,127億ドル、自己資本比率25.7%）。次に見る点：売上高の伸びが営業利益率の回復につながるか、営業CFと設備投資のバランスを確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/NEE"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4390,18 +4395,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "25.8 十億米ドル",
+    "netIncome": "6.8 十億米ドル",
+    "operatingCF": "12.5 十億米ドル",
+    "operatingProfit": "8.3 十億米ドル",
+    "operatingMargin": "32.1%",
+    "equityRatio": "25.7%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 24.8,
+     "operatingProfit": 10.237,
+     "operatingMargin": 41.3,
+     "netIncome": 7.31,
+     "equityRatio": 26.7,
+     "operatingCF": 11.301
+    },
+    {
+     "period": "FY2024",
+     "revenue": 23.5,
+     "operatingProfit": 7.479,
+     "operatingMargin": 31.8,
+     "netIncome": 6.946,
+     "equityRatio": 26.3,
+     "operatingCF": 13.26
+    },
+    {
+     "period": "FY2025",
+     "revenue": 25.8,
+     "operatingProfit": 8.28,
+     "operatingMargin": 32.1,
+     "netIncome": 6.835,
+     "equityRatio": 25.7,
+     "operatingCF": 12.485
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0067",
    "name": "BlackRock",
    "code": "BLK",
    "group": "金融",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは金融、構成比率は約0.26%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "世界最大級の資産運用会社で、iShares等のETFや機関投資家・個人向け運用サービスを提供する。営業利益が開示上定義できるため金融業態でも営業利益を表示する。S&P500構成比率は約0.26%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2023の179億ドルからFY2025に242億ドルへ拡大したが、営業利益率は37.1%（FY2024）から29.1%へ低下し、純利益も64億ドルから56億ドルへ減った。営業CFは39億ドル。理由・背景：集計上、売上高の伸びに対して営業利益が減少しており、総資産は1,700億ドルへ増え自己資本比率は32.9%となった。次に見る点：売上高の増加が利益率の回復を伴うか、営業CFの推移を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/BLK"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4412,18 +4463,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "24.2 十億米ドル",
+    "netIncome": "5.6 十億米ドル",
+    "operatingCF": "3.9 十億米ドル",
+    "operatingProfit": "7.0 十億米ドル",
+    "operatingMargin": "29.1%",
+    "equityRatio": "32.9%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 17.859,
+     "operatingProfit": 6.275,
+     "operatingMargin": 35.1,
+     "netIncome": 5.502,
+     "equityRatio": 31.9,
+     "operatingCF": 4.165
+    },
+    {
+     "period": "FY2024",
+     "revenue": 20.407,
+     "operatingProfit": 7.574,
+     "operatingMargin": 37.1,
+     "netIncome": 6.369,
+     "equityRatio": 34.3,
+     "operatingCF": 4.956
+    },
+    {
+     "period": "FY2025",
+     "revenue": 24.216,
+     "operatingProfit": 7.045,
+     "operatingMargin": 29.1,
+     "netIncome": 5.553,
+     "equityRatio": 32.9,
+     "operatingCF": 3.927
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0068",
    "name": "Deere",
    "code": "DE",
    "group": "資本財",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは資本財、構成比率は約0.25%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "農業機械・建設機械等を手がけるメーカー（John Deere）。決算期は10月末〜11月初で、直近期は2026年11月期。営業利益は集計出典で「売上高−総費用」として算出された値。S&P500構成比率は約0.25%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2024の517億ドルからFY2025に457億ドルへ落ち込んだ後、FY2026に477億ドルへ戻したが、営業利益率は17.5%から13.4%へ低下したままである。純利益は49億ドル、営業CFは60億ドル。理由・背景：集計上、売上高の回復に対して利益率の回復は伴っておらず、自己資本比率は26.8%まで上昇した。次に見る点：売上高の回復が続くかと、営業利益率・営業CFの推移を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/DE"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4434,18 +4531,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "10月末〜11月初",
+   "latestPeriod": "FY2026（2026年11月期）",
+   "metrics": {
+    "revenue": "47.7 十億米ドル",
+    "netIncome": "4.9 十億米ドル",
+    "operatingCF": "6.0 十億米ドル",
+    "operatingProfit": "6.4 十億米ドル",
+    "operatingMargin": "13.4%",
+    "equityRatio": "26.8%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 51.716,
+     "operatingProfit": 9.039,
+     "operatingMargin": 17.5,
+     "netIncome": 7.1,
+     "equityRatio": 21.3,
+     "operatingCF": 9.231
+    },
+    {
+     "period": "FY2025",
+     "revenue": 45.684,
+     "operatingProfit": 6.257,
+     "operatingMargin": 13.7,
+     "netIncome": 5.027,
+     "equityRatio": 24.5,
+     "operatingCF": 7.459
+    },
+    {
+     "period": "FY2026",
+     "revenue": 47.704,
+     "operatingProfit": 6.397,
+     "operatingMargin": 13.4,
+     "netIncome": 4.86,
+     "equityRatio": 26.8,
+     "operatingCF": 5.978
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0069",
    "name": "Union Pacific",
    "code": "UNP",
    "group": "資本財",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは資本財、構成比率は約0.25%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "米国西部を中心に貨物鉄道輸送を行う大手鉄道会社。S&P500構成比率は約0.25%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2023の241億ドルからFY2025に245億ドルへ緩やかに増え、営業利益率は37.7%から40.2%へ上昇した。純利益は71億ドル、営業CFは93億ドル。理由・背景：集計上、売上高の伸びは小さい一方で利益率が高水準で推移しており、自己資本比率は26.5%である。次に見る点：40%前後の営業利益率と営業CFの水準が維持されるかを確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/UNP"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4456,18 +4599,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "24.5 十億米ドル",
+    "netIncome": "7.1 十億米ドル",
+    "operatingCF": "9.3 十億米ドル",
+    "operatingProfit": "9.8 十億米ドル",
+    "operatingMargin": "40.2%",
+    "equityRatio": "26.5%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 24.119,
+     "operatingProfit": 9.082,
+     "operatingMargin": 37.7,
+     "netIncome": 6.379,
+     "equityRatio": 22.0,
+     "operatingCF": 8.379
+    },
+    {
+     "period": "FY2024",
+     "revenue": 24.25,
+     "operatingProfit": 9.713,
+     "operatingMargin": 40.1,
+     "netIncome": 6.747,
+     "equityRatio": 24.9,
+     "operatingCF": 9.346
+    },
+    {
+     "period": "FY2025",
+     "revenue": 24.51,
+     "operatingProfit": 9.846,
+     "operatingMargin": 40.2,
+     "netIncome": 7.138,
+     "equityRatio": 26.5,
+     "operatingCF": 9.29
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0070",
    "name": "Danaher",
    "code": "DHR",
    "group": "ヘルスケア",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターはヘルスケア、構成比率は約0.25%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "ライフサイエンス・診断・バイオプロセス等の機器や消耗品を提供するヘルスケア企業。S&P500構成比率は約0.25%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2025に246億ドルへ増えたが、営業利益率はFY2023の21.8%から19.1%へ低下が続いた。純利益は36億ドル、営業CFは64億ドルで純利益を大きく上回った。理由・背景：集計上、売上高の回復に対して営業利益は減少しており、自己資本比率は62.9%と高水準である。次に見る点：売上高の伸びが利益率の低下を止めるか、営業CFの水準を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/DHR"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4478,18 +4667,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "24.6 十億米ドル",
+    "netIncome": "3.6 十億米ドル",
+    "operatingCF": "6.4 十億米ドル",
+    "operatingProfit": "4.7 十億米ドル",
+    "operatingMargin": "19.1%",
+    "equityRatio": "62.9%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 23.89,
+     "operatingProfit": 5.202,
+     "operatingMargin": 21.8,
+     "netIncome": 4.764,
+     "equityRatio": 63.3,
+     "operatingCF": 7.164
+    },
+    {
+     "period": "FY2024",
+     "revenue": 23.875,
+     "operatingProfit": 4.863,
+     "operatingMargin": 20.4,
+     "netIncome": 3.899,
+     "equityRatio": 63.9,
+     "operatingCF": 6.688
+    },
+    {
+     "period": "FY2025",
+     "revenue": 24.568,
+     "operatingProfit": 4.69,
+     "operatingMargin": 19.1,
+     "netIncome": 3.614,
+     "equityRatio": 62.9,
+     "operatingCF": 6.416
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0071",
    "name": "AppLovin",
    "code": "APP",
    "group": "コミュニケーション・サービス",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターはコミュニケーション・サービス、構成比率は約0.24%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "モバイルアプリ向け広告・収益化プラットフォームを提供する企業。S&P500構成比率は約0.24%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2023の18億ドルからFY2025に55億ドルへ急拡大し、営業利益率も41.9%から75.8%へ上昇した。純利益は33億ドル、営業CFは40億ドル。理由・背景：集計上、売上高と利益率が同時に大きく伸びた期であり、自己資本比率は18.6%（FY2024）から29.4%へ上昇した。次に見る点：高い売上成長と利益率の持続性、営業CFの推移を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/APP"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4500,18 +4735,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "5.5 十億米ドル",
+    "netIncome": "3.3 十億米ドル",
+    "operatingCF": "4.0 十億米ドル",
+    "operatingProfit": "4.2 十億米ドル",
+    "operatingMargin": "75.8%",
+    "equityRatio": "29.4%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 1.842,
+     "operatingProfit": 0.772,
+     "operatingMargin": 41.9,
+     "netIncome": 0.357,
+     "equityRatio": 23.4,
+     "operatingCF": 1.062
+    },
+    {
+     "period": "FY2024",
+     "revenue": 3.224,
+     "operatingProfit": 1.911,
+     "operatingMargin": 59.3,
+     "netIncome": 1.58,
+     "equityRatio": 18.6,
+     "operatingCF": 2.099
+    },
+    {
+     "period": "FY2025",
+     "revenue": 5.481,
+     "operatingProfit": 4.152,
+     "operatingMargin": 75.8,
+     "netIncome": 3.334,
+     "equityRatio": 29.4,
+     "operatingCF": 3.971
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0072",
    "name": "Charles Schwab",
    "code": "SCHW",
    "group": "金融",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは金融、構成比率は約0.24%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "証券仲介・資産運用・銀行業務を展開する金融グループ。金融業態のため営業利益は定義せず省略し、売上高は総収益で表示する。S&P500構成比率は約0.24%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：金融業態のため営業利益は省略した。総収益はFY2023の188億ドルからFY2025に239億ドルへ拡大し、純利益は51億ドルから89億ドルへ増えた。営業CFはFY2023に196億ドル、FY2024に27億ドル、FY2025に93億ドルと年により大きく振れた。理由・背景：預金等の動きを含む金融業態では営業CFの変動が大きくなりやすく、自己資本比率は10.1%である。次に見る点：総収益・純利益の伸びと、営業CFの変動要因を確認する。",
+   "nextCheck": "次期10-Kで売上高・純利益・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/SCHW"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4522,18 +4803,56 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "23.9 十億米ドル",
+    "netIncome": "8.9 十億米ドル",
+    "operatingCF": "9.3 十億米ドル",
+    "equityRatio": "10.1%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 18.837,
+     "netIncome": 5.067,
+     "equityRatio": 8.3,
+     "operatingCF": 19.587
+    },
+    {
+     "period": "FY2024",
+     "revenue": 19.606,
+     "netIncome": 5.942,
+     "equityRatio": 10.1,
+     "operatingCF": 2.67
+    },
+    {
+     "period": "FY2025",
+     "revenue": 23.921,
+     "netIncome": 8.852,
+     "equityRatio": 10.1,
+     "operatingCF": 9.311
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0073",
    "name": "AT&T",
    "code": "T",
    "group": "コミュニケーション・サービス",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターはコミュニケーション・サービス、構成比率は約0.24%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "携帯電話・ブロードバンド等の通信サービスを提供する米国の大手通信事業者。S&P500構成比率は約0.24%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2025に1,256億ドルへ増え、営業利益率は15.6%（FY2024）から19.2%へ戻った。純利益は220億ドル、営業CFは403億ドル。理由・背景：集計上、純利益は営業利益242億ドルに近い水準まで増えており、自己資本比率は30.1%である。次に見る点：営業利益率の回復が続くか、純利益と営業CFの関係を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/T"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4544,18 +4863,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "125.6 十億米ドル",
+    "netIncome": "22.0 十億米ドル",
+    "operatingCF": "40.3 十億米ドル",
+    "operatingProfit": "24.2 十億米ドル",
+    "operatingMargin": "19.2%",
+    "equityRatio": "30.1%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 122.428,
+     "operatingProfit": 23.461,
+     "operatingMargin": 19.2,
+     "netIncome": 14.4,
+     "equityRatio": 28.9,
+     "operatingCF": 38.314
+    },
+    {
+     "period": "FY2024",
+     "revenue": 122.336,
+     "operatingProfit": 19.049,
+     "operatingMargin": 15.6,
+     "netIncome": 10.948,
+     "equityRatio": 30.0,
+     "operatingCF": 38.771
+    },
+    {
+     "period": "FY2025",
+     "revenue": 125.648,
+     "operatingProfit": 24.162,
+     "operatingMargin": 19.2,
+     "netIncome": 21.953,
+     "equityRatio": 30.1,
+     "operatingCF": 40.284
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0074",
    "name": "Marvell Technology",
    "code": "MRVL",
    "group": "情報技術",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは情報技術、構成比率は約0.24%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "データセンター・通信向け等の半導体を手がける企業。決算期は1月末〜2月初で、直近期は2026年1月期（FY2024は2024年2月期、FY2025は2025年2月期）。S&P500構成比率は約0.24%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2025の58億ドルからFY2026に82億ドルへ拡大し、営業利益はマイナス7億ドルからプラス13億ドル（営業利益率16.1%）へ転じた。純利益は27億ドル、営業CFは18億ドル。理由・背景：集計上、売上高の急拡大と利益の黒字転換が同時に起きた期であり、自己資本比率は64.2%である。次に見る点：売上高の伸びと営業利益率の維持、営業CFの推移を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/MRVL"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4566,18 +4931,64 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "1月末〜2月初",
+   "latestPeriod": "FY2026（2026年1月期）",
+   "metrics": {
+    "revenue": "8.2 十億米ドル",
+    "netIncome": "2.7 十億米ドル",
+    "operatingCF": "1.8 十億米ドル",
+    "operatingProfit": "1.3 十億米ドル",
+    "operatingMargin": "16.1%",
+    "equityRatio": "64.2%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 5.508,
+     "operatingProfit": -0.568,
+     "operatingMargin": -10.3,
+     "netIncome": -0.933,
+     "equityRatio": 69.9,
+     "operatingCF": 1.371
+    },
+    {
+     "period": "FY2025",
+     "revenue": 5.767,
+     "operatingProfit": -0.72,
+     "operatingMargin": -12.5,
+     "netIncome": -0.885,
+     "equityRatio": 66.5,
+     "operatingCF": 1.681
+    },
+    {
+     "period": "FY2026",
+     "revenue": 8.195,
+     "operatingProfit": 1.323,
+     "operatingMargin": 16.1,
+     "netIncome": 2.67,
+     "equityRatio": 64.2,
+     "operatingCF": 1.751
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0075",
    "name": "ConocoPhillips",
    "code": "COP",
    "group": "エネルギー",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターはエネルギー、構成比率は約0.23%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "石油・天然ガスの探鉱・生産を行うエネルギー企業。営業利益は集計出典で「売上高−総費用」として算出された値。S&P500構成比率は約0.23%（2026-12-21時点の代替リスト）。",
+   "commentary": "数字：売上高はFY2023の485億ドルからFY2025に518億ドルへ増えたが、営業利益率は35.3%から26.7%へ低下し、純利益も110億ドルから80億ドルへ減った。営業CFは198億ドルで高水準を維持した。理由・背景：集計上、売上高の増加に対して利益が減少しており、自己資本比率は52.9%である。次に見る点：営業利益率の低下が止まるか、営業CFの水準を確認する。",
+   "nextCheck": "次期10-Kで売上高・営業利益率・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "technofundaglobal.com 決算データ集計（SEC 10-K等のXBRL開示に基づく集計出典。一次資料の10-Kを直接確認したものではなく、SEC開示に基づく集計による。自己資本比率は自己資本÷総資産で算出）",
+     "date": "2026-12-25",
+     "url": "https://technofundaglobal.com/company/COP"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -4588,7 +4999,48 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "51.8 十億米ドル",
+    "netIncome": "8.0 十億米ドル",
+    "operatingCF": "19.8 十億米ドル",
+    "operatingProfit": "13.8 十億米ドル",
+    "operatingMargin": "26.7%",
+    "equityRatio": "52.9%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 48.522,
+     "operatingProfit": 17.112,
+     "operatingMargin": 35.3,
+     "netIncome": 10.957,
+     "equityRatio": 51.4,
+     "operatingCF": 19.965
+    },
+    {
+     "period": "FY2024",
+     "revenue": 49.418,
+     "operatingProfit": 14.613,
+     "operatingMargin": 29.6,
+     "netIncome": 9.245,
+     "equityRatio": 52.8,
+     "operatingCF": 20.124
+    },
+    {
+     "period": "FY2025",
+     "revenue": 51.824,
+     "operatingProfit": 13.832,
+     "operatingMargin": 26.7,
+     "netIncome": 7.988,
+     "equityRatio": 52.9,
+     "operatingCF": 19.796
+    }
+   ],
+   "historyUnit": "十億米ドル"
   },
   {
    "id": "sp500-0076",

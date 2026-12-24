@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-25",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（NextEra Energy、BlackRock、Deere、Union Pacific、Danaher、AppLovin、Charles Schwab、AT&T、Marvell Technology、ConocoPhillips）に過去3期データと解説を登録し分析済みにした。Charles Schwabは金融業態のため営業利益を省略、Deere（11月期）・Marvell Technology（1月期）は決算期を明記。"
+  },
+  {
    "date": "2026-12-24",
    "companyId": "",
    "companyName": "",
