@@ -36,7 +36,7 @@ function render(){
  $('#more').classList.toggle('hidden',cs.length<=shown);
 }
 function renderFields(){
- const fs=DATA.fields;$('#count').textContent=fs.length+'分野';
+ const fs=[...DATA.fields].sort((a,b)=>b.companies.filter(c=>c.status==='analyzed').length-a.companies.filter(c=>c.status==='analyzed').length||b.companies.filter(c=>c.status!=='empty').length-a.companies.filter(c=>c.status!=='empty').length);$('#count').textContent=fs.length+'分野';
  $('#list').innerHTML=fs.slice(0,shown).map(f=>`<button class="card" onclick="openField('${esc(f.id)}')">
   <span class="badge ${f.name.includes('未登録')?'todo':''}">分野 ${esc(f.id)}</span><h3>${esc(f.name)}</h3>
   <div class="meta">シェア定義：${esc(f.shareDefinition||'未設定')}<br>トップ5登録：${f.companies.filter(c=>c.status!=='empty').length}/5社</div></button>`).join('');
