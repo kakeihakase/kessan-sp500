@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-27",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Southern Company、Regeneron Pharmaceuticals、Sandisk、Equinix、Marriott International、Capital One Financial、HCA Healthcare、CVS Health、Valero Energy、General Dynamics）に過去3期データと解説を登録し分析済みにした。Capital One Financial・HCA Healthcareは営業利益を省略し税引前利益を代替として明記。Sandiskは7月期、Capital OneはDiscover買収で単純比較不可と注記。"
+  },
+  {
    "date": "2026-12-26",
    "companyId": "",
    "companyName": "",
