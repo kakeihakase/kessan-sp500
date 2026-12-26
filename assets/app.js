@@ -75,7 +75,7 @@ function showCompany(id){
  const hist=UPDATES.filter(u=>u.companyId===id).map(u=>`<li>${esc(u.date)}：${esc(u.summary)}</li>`).join('');
  const src=(c.sources||[]).map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>（${esc(s.date||'')}）</li>`).join('');
  $('#detail').innerHTML=`<div class="panel"><button class="secondary" onclick="backToList()">← 一覧へ</button>
- <h2>${esc(c.name||'未登録の枠')}</h2><p class="meta">${esc(c.code||'')} ${esc(c.field||c.group||'')} ${c.rank?'／分野内'+c.rank+'位':''}<br>状態：${statusLabel[c.status]||esc(c.status)}／会計基準：${esc(c.accounting||'未登録')}／決算期：${esc(c.fiscalYearEnd||'未登録')}／直近決算：${esc(c.latestPeriod||'未登録')}</p>
+ <h2>${esc(c.name||'未登録の枠')}</h2><p class="meta">${esc(c.code||'')} ${esc(c.field||c.group||'')} ${c.rank?'／分野内'+c.rank+'位':''}<br>状態：${statusLabel[c.status]||esc(c.status)}／会計基準：${esc(c.accounting&&c.accounting!=='—'?c.accounting:'未登録')}／決算期：${esc(c.fiscalYearEnd||'未登録')}／直近決算：${esc(c.latestPeriod||'未登録')}</p>
  ${c.status==='empty'?'<div class="note">この枠は公式リスト取込待ちです。企業名・シェア・構成比率は推測で補わず、基準日付きの公式資料で登録します。</div>':''}
  <h3>企業概要</h3><p class="muted">${esc(c.overview||'未登録')}</p>
  <h3>決算指標（${esc(c.latestPeriod||'期間未登録')}）</h3><div class="scroll"><table><tr><th>項目</th><th>金額・比率</th></tr>${metricRows(c)}</table></div>
