@@ -4,6 +4,12 @@
    "date": "2026-12-26",
    "companyId": "",
    "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Uber Technologies、Starbucks、Parker-Hannifin、Medtronic、Booking Holdings、Bristol Myers Squibb、CME Group、Stryker、Newmont、Airbnb）に過去3期データと解説を登録し分析済みにした。Parker-Hannifin・Bristol Myers Squibb・Newmontは営業利益の小計表示がないため営業利益を省略し税引前利益を代替として明記。決算期の違いを各社に明記。"
+  },
+  {
+   "date": "2026-12-26",
+   "companyId": "",
+   "companyName": "",
    "summary": "S&P500構成比率順の未分析次10社（Accenture、Progressive、Eaton、Altria Group、Salesforce、Boeing、Automatic Data Processing、Prologis、Lowe's、McKesson）に過去3期データと解説を登録し分析済みにした。Progressiveは保険業、Automatic Data Processingは営業利益小計がないため営業利益を省略。決算期の違いを各社に明記。"
   },
   {
