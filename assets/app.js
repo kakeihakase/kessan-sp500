@@ -45,8 +45,8 @@ function renderFields(){
 function openField(id){currentField=id;const f=DATA.fields.find(x=>x.id===id);$('#detail').innerHTML=`<div class="panel"><button class="secondary" onclick="backToList()">← 分野一覧へ</button><h2>${esc(f.name)}</h2><p class="muted">シェア定義：${esc(f.shareDefinition||'未設定')}／基準日：${esc(f.asOf||'未設定')}</p><div class="grid">${f.companies.map(c=>`<button class="card" onclick="showCompany('${esc(c.id)}')"><span class="badge ${c.status==='empty'?'todo':''}">${c.rank}位・${statusLabel[c.status]}</span><h3>${esc(c.name||'未登録')}</h3><div class="meta">${esc(c.code||'')}</div></button>`).join('')}</div></div>`;$('#detail').scrollIntoView({behavior:'smooth'});}
 function backToList(){currentField=null;$('#detail').innerHTML='';render();}
 function metricRows(c){
- const m=c.metrics||{};const rows=[['売上高（営業収益・売上収益）',m.revenue],['営業利益',m.operatingProfit],['営業利益率',m.operatingMargin],['親会社帰属当期利益',m.netIncome],['自己資本比率',m.equityRatio],['営業キャッシュフロー',m.operatingCF],['投資キャッシュフロー',m.investingCF],['財務キャッシュフロー',m.financingCF],['現金及び現金同等物',m.cash]];
- return rows.map(r=>`<tr><td>${r[0]}</td><td>${esc(r[1]||'—')}</td></tr>`).join('');
+ const m=c.metrics||{};const opL=c.operatingProfitLabel?c.operatingProfitLabel+'（営業利益ではない）':'営業利益';const mgL=c.operatingMarginLabel?c.operatingMarginLabel+'（営業利益率ではない）':'営業利益率';const rows=[['売上高（営業収益・売上収益）',m.revenue],[opL,m.operatingProfit],[mgL,m.operatingMargin],['親会社帰属当期利益',m.netIncome],['自己資本比率',m.equityRatio],['営業キャッシュフロー',m.operatingCF],['投資キャッシュフロー',m.investingCF],['財務キャッシュフロー',m.financingCF],['現金及び現金同等物',m.cash],['代替指標（会社公表の営業利益）',m.operatingProfitAlternative],['CET1比率（代替指標）',m.cet1Ratio],['Solvency II比率（代替指標）',m.solvencyIIRatio]];
+ return rows.filter(r=>r[1]).map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('');
 }
 
 function fmtNum(v){return v==null||v===''?'—':Number(v).toLocaleString('ja-JP',{maximumFractionDigits:2});}
@@ -61,12 +61,12 @@ function barChart(title,rows,key,unit){
 function historySection(c){
  const h=(c.history||[]).filter(r=>r&&r.period);
  if(!h.length)return '<h3>過去3期の推移</h3><p class="muted">過去3期データは未登録です。決算短信・有価証券報告書等の一次資料で確認できた期から順に登録します。</p>';
- const unit=c.historyUnit||'';
+ const unit=c.historyUnit||'';const opL=c.operatingProfitLabel?c.operatingProfitLabel+'（営業利益ではない）':'営業利益';const mgL=c.operatingMarginLabel?c.operatingMarginLabel+'（営業利益率ではない）':'営業利益率';
  const rows=h.map(r=>`<tr><td>${esc(r.period)}</td><td>${fmtNum(r.revenue)}</td><td>${fmtNum(r.operatingProfit)}</td><td>${r.operatingMargin==null?'—':fmtNum(r.operatingMargin)+'%'}</td><td>${fmtNum(r.netIncome)}</td><td>${r.equityRatio==null?'—':fmtNum(r.equityRatio)+'%'}</td><td>${fmtNum(r.operatingCF)}</td></tr>`).join('');
  return `<h3>過去3期の推移${unit?'（金額単位：'+esc(unit)+'）':''}</h3>
- <div class="charts">${barChart('売上高',h,'revenue',unit)}${barChart('営業利益',h,'operatingProfit',unit)}${barChart('営業CF',h,'operatingCF',unit)}${barChart('営業利益率',h,'operatingMargin','%')}</div>
- <div class="scroll"><table><tr><th>期</th><th>売上高</th><th>営業利益</th><th>営業利益率</th><th>当期利益</th><th>自己資本比率</th><th>営業CF</th></tr>${rows}</table></div>
- <p class="muted">営業利益率＝営業利益÷売上高×100。自己資本比率は各社の開示値（親会社所有者帰属持分比率等、定義は出典参照）。</p>`;
+ <div class="charts">${barChart('売上高',h,'revenue',unit)}${barChart(opL,h,'operatingProfit',unit)}${barChart('営業CF',h,'operatingCF',unit)}${barChart(mgL,h,'operatingMargin','%')}</div>
+ <div class="scroll"><table><tr><th>期</th><th>売上高</th><th>${esc(opL)}</th><th>${esc(mgL)}</th><th>当期利益</th><th>自己資本比率</th><th>営業CF</th></tr>${rows}</table></div>
+ <p class="muted">${c.operatingProfitLabel?esc(c.operatingMarginLabel||'利益率')+'＝'+esc(c.operatingProfitLabel)+'÷売上高×100で、営業利益率ではありません。':'営業利益率＝営業利益÷売上高×100。'}自己資本比率は各社の開示値（親会社所有者帰属持分比率等、定義は出典参照）。銀行・保険等で営業利益が定義できない業態は省略しています。</p>`;
 }
 
 function showCompany(id){
