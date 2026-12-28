@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-29",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Emerson Electric、Cintas、Cadence Design Systems、CSX、Royal Caribbean Group、Trane Technologies、Monster Beverage、Johnson Controls International、Ecolab、ServiceNow）に過去3期データと解説を登録し分析済みにした。Emerson Electric・Johnson Controlsは営業利益の小計表示がないため省略し税引前利益を代替として明記。9月期・5月期の社はFY2026までを直近3期とした。"
+  },
+  {
    "date": "2026-12-28",
    "companyId": "",
    "companyName": "",
