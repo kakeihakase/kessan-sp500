@@ -4,6 +4,12 @@
    "date": "2026-12-28",
    "companyId": "",
    "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Howmet Aerospace、Bank of New York Mellon、Comcast、Waste Management、United Parcel Service、Motorola Solutions、American Tower、Synopsys、Williams Companies、Blackstone）に過去3期データと解説を登録し分析済みにした。BNY・Blackstoneは営業利益の小計表示がないため省略し税引前利益を代替として明記。American TowerはREITだが営業利益の小計があるため掲載。Synopsysは10月期でFY2026までを直近3期とした。"
+  },
+  {
+   "date": "2026-12-28",
+   "companyId": "",
+   "companyName": "",
    "summary": "S&P500構成比率順の未分析次10社（Quanta Services、Marsh、Intercontinental Exchange、Marathon Petroleum、Duke Energy、Moderna、Constellation Energy、Corning、Phillips 66、3M）に過去3期データと解説を登録し分析済みにした。Phillips 66は営業利益の小計表示がないため省略し税引前利益を代替として明記。Modernaは赤字期を負値表示、3MはSolventum分離で単純比較不可と注記。"
   },
   {
