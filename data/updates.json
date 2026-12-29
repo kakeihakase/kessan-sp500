@@ -1,6 +1,12 @@
 {
  "updates": [
   {
+   "date": "2026-12-30",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Sherwin-Williams、KKR、U.S. Bancorp、Moody's、Elevance Health、Mondelez International、Adobe、Northrop Grumman、PNC Financial Services、Hilton Worldwide）に過去3期データと解説を登録し分析済みにした。Sherwin-Williams・KKR・U.S. Bancorp・Elevance Health・PNCは営業利益の小計表示がないため省略し税引前利益を代替として明記。AdobeはFY2026（2026年11月期）までを直近3期とした。"
+  },
+  {
    "date": "2026-12-29",
    "companyId": "",
    "companyName": "",

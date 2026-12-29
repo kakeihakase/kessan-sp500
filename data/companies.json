@@ -9828,11 +9828,16 @@
    "name": "Sherwin-Williams",
    "code": "SHW",
    "group": "素材",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは素材、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "塗料・コーティング製品の製造・販売を手がける企業である。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略する（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：営業利益の小計表示がないため営業利益は省略し、代替として営業利益ではない税引前利益を示すと、FY2023の31.1億ドルからFY2024に34.5億ドルへ増え、FY2025は33.4億ドルへ下がった。売上高は230.5億ドルから235.7億ドルへ小幅に増え、純利益は25.7億ドル、営業CFは34.5億ドル、自己資本比率は17.8%となった。理由：FY2025は増収でも税引前利益と純利益が前年を下回っており、販管費や利息等の増加が影響したとみられるが、内訳の断定はしない。背景・世界情勢：住宅・建設需要、原材料価格、金利水準の影響を受けやすい。次に見る点：売上成長と税引前利益の方向、営業CFの水準、自己資本比率の推移を確認する。分からないこと：増収のうち価格・数量・買収寄与の内訳はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Sherwin-Williams 2025年12月期 Form 10-K（SEC EDGAR、2026-02-19提出、一次資料）",
+     "date": "2026-02-19",
+     "url": "https://www.sec.gov/Archives/edgar/data/89800/000008980026000008/0000089800-26-000008-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9843,18 +9848,57 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "23.6 十億米ドル",
+    "netIncome": "2.6 十億米ドル",
+    "operatingCF": "3.5 十億米ドル",
+    "equityRatio": "17.8%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 23.052,
+     "netIncome": 2.389,
+     "equityRatio": 16.2,
+     "operatingCF": 3.522
+    },
+    {
+     "period": "FY2024",
+     "revenue": 23.099,
+     "netIncome": 2.681,
+     "equityRatio": 17.1,
+     "operatingCF": 3.153
+    },
+    {
+     "period": "FY2025",
+     "revenue": 23.574,
+     "netIncome": 2.569,
+     "equityRatio": 17.8,
+     "operatingCF": 3.452
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略した。代替表示として、営業利益ではない税引前利益はFY2023 3.110十億米ドル、FY2024 3.452十億米ドル、FY2025 3.338十億米ドルである。売上高はNet sales、純利益は連結純利益である。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0147",
    "name": "KKR",
    "code": "KKR",
    "group": "金融",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは金融、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "プライベートエクイティ、クレジット、実物資産等の代替資産運用と、保険事業を手がける投資会社である。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略する（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：営業利益の小計表示がないため営業利益は省略し、代替として営業利益ではない税引前利益を示すと、FY2023の65.6億ドルからFY2024に58.6億ドルへ下がり、FY2025は71.0億ドルへ増えた。売上高は218.8億ドルから194.6億ドルへ減り、KKR帰属純利益は23.7億ドル、営業CFは4.8億ドル、自己資本比率は7.5%となった。理由：税引前利益が増えても非支配持分への帰属が大きく、KKR帰属純利益は3期続けて減った。営業CFはFY2023のマイナスからFY2024に66.5億ドル、FY2025に4.8億ドルと振れが大きい。背景・世界情勢：資産価格と金利、保険事業の保険料収入、運用資産残高の影響を受けやすい。次に見る点：売上高の内訳、非支配持分との利益配分、営業CFの振れ、自己資本比率の推移を確認する。分からないこと：減収のうち保険・運用・投資収益の寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "KKR 2025年12月期 Form 10-K（SEC EDGAR、2026-02-27提出、一次資料）",
+     "date": "2026-02-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491226000007/0001404912-26-000007-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9865,18 +9909,57 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "19.5 十億米ドル",
+    "netIncome": "2.4 十億米ドル",
+    "operatingCF": "0.5 十億米ドル",
+    "equityRatio": "7.5%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 14.499,
+     "netIncome": 3.732,
+     "equityRatio": 7.2,
+     "operatingCF": -1.494
+    },
+    {
+     "period": "FY2024",
+     "revenue": 21.879,
+     "netIncome": 3.076,
+     "equityRatio": 6.6,
+     "operatingCF": 6.65
+    },
+    {
+     "period": "FY2025",
+     "revenue": 19.464,
+     "netIncome": 2.37,
+     "equityRatio": 7.5,
+     "operatingCF": 0.478
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略した。代替表示として、営業利益ではない税引前利益はFY2023 6.555十億米ドル、FY2024 5.860十億米ドル、FY2025 7.099十億米ドルである。売上高はTotal revenues、純利益はKKR & Co. Inc.帰属純利益（普通株主帰属とは異なる）である。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0148",
    "name": "U.S. Bancorp",
    "code": "USB",
    "group": "金融",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは金融、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "米国で銀行業務、決済サービス、資産管理等を営む銀行持株会社である。銀行業態のため連結損益計算書に営業利益の小計表示がなく、営業利益・営業利益率は省略する（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：営業利益の小計表示がないため営業利益は省略し、代替として営業利益ではない税引前利益を示すと、FY2023の68.7億ドルからFY2025に95.2億ドルへ増えた。総純収益は281.4億ドルから274.6億ドルへ減った後、286.6億ドルへ戻し、帰属純利益は54.3億ドルから75.7億ドルへ増えた。営業CFは79.7億ドル、自己資本比率は9.4%となった。理由：FY2025は増収と税引前利益の増加が重なった。営業CFはFY2024の113.5億ドルから下がっており、銀行の営業CFは貸出・預金等の動きで振れやすい点に注意が要る。背景・世界情勢：金利水準と利ざや、信用コスト、決済取扱高の影響を受けやすい。次に見る点：純金利収入と非金利収入、信用損失引当、自己資本比率の推移を確認する。分からないこと：増益のうち金利・手数料・信用コストの寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "U.S. Bancorp 2025年12月期 Form 10-K（SEC EDGAR、2026-02-23提出、一次資料）",
+     "date": "2026-02-23",
+     "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/0000036104-26-000011-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9887,18 +9970,57 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "28.7 十億米ドル",
+    "netIncome": "7.6 十億米ドル",
+    "operatingCF": "8.0 十億米ドル",
+    "equityRatio": "9.4%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 28.144,
+     "netIncome": 5.429,
+     "equityRatio": 8.3,
+     "operatingCF": 8.393
+    },
+    {
+     "period": "FY2024",
+     "revenue": 27.455,
+     "netIncome": 6.299,
+     "equityRatio": 8.6,
+     "operatingCF": 11.35
+    },
+    {
+     "period": "FY2025",
+     "revenue": 28.656,
+     "netIncome": 7.57,
+     "equityRatio": 9.4,
+     "operatingCF": 7.97
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略した。代替表示として、営業利益ではない税引前利益はFY2023 6.865十億米ドル、FY2024 7.909十億米ドル、FY2025 9.517十億米ドルである。売上高は課税換算（taxable-equivalent）ベースのTotal net revenue、純利益はU.S. Bancorp帰属純利益（優先配当控除前）である。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0149",
    "name": "Moody's",
    "code": "MCO",
    "group": "金融",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは金融、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "信用格付け事業と、リスク・財務分析等のデータ・ソリューション事業を営む企業である（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：売上高はFY2023の59.2億ドルからFY2025に77.2億ドルへ増え、営業利益は21.4億ドルから33.5億ドルへ、営業利益率は36.1%から43.4%へ上がった。純利益は24.6億ドル、営業CFは29.0億ドル、自己資本比率は25.6%となった。理由：増収と利益率の上昇が3期続いて重なっており、格付け発行量の回復と分析事業の伸びが寄与したとみられるが、内訳の断定はしない。背景・世界情勢：債券発行量と金利環境、企業の資金調達動向の影響を受けやすい。次に見る点：売上成長と営業利益率の維持、営業CFの水準、自己資本比率の推移を確認する。分からないこと：増収のうち格付け・分析事業の寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Moody's 2025年12月期 Form 10-K（SEC EDGAR、2026-02-18提出、一次資料）",
+     "date": "2026-02-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1059556/0001628280-26-009136-index.html"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9909,18 +10031,65 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "7.7 十億米ドル",
+    "netIncome": "2.5 十億米ドル",
+    "operatingCF": "2.9 十億米ドル",
+    "operatingProfit": "3.4 十億米ドル",
+    "operatingMargin": "43.4%",
+    "equityRatio": "25.6%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 5.916,
+     "operatingProfit": 2.137,
+     "operatingMargin": 36.1,
+     "netIncome": 1.607,
+     "equityRatio": 22.7,
+     "operatingCF": 2.151
+    },
+    {
+     "period": "FY2024",
+     "revenue": 7.088,
+     "operatingProfit": 2.875,
+     "operatingMargin": 40.6,
+     "netIncome": 2.058,
+     "equityRatio": 23.0,
+     "operatingCF": 2.838
+    },
+    {
+     "period": "FY2025",
+     "revenue": 7.718,
+     "operatingProfit": 3.351,
+     "operatingMargin": 43.4,
+     "netIncome": 2.459,
+     "equityRatio": 25.6,
+     "operatingCF": 2.901
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。純利益はMoody's帰属純利益である。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0150",
    "name": "Elevance Health",
    "code": "ELV",
    "group": "ヘルスケア",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターはヘルスケア、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "医療保険プランの提供と、Carelonブランドの医療サービス事業を営む企業である。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略する（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：営業利益の小計表示がないため営業利益は省略し、代替として営業利益ではない税引前利益を示すと、FY2023の77.2億ドルからFY2024に79.0億ドルへ増え、FY2025は67.1億ドルへ下がった。総収益は1,713.4億ドルから1,991.3億ドルへ増えた一方、純利益は56.6億ドルへ減り、営業CFは80.6億ドルから42.9億ドルへ下がった。自己資本比率は36.1%となった。理由：FY2025は大幅な増収でも利益が減っており、医療費の増加が保険料収入の伸びを上回った形である。背景・世界情勢：医療費動向、公的医療制度の改定、会員数の影響を受けやすい。次に見る点：医療費率の方向、営業CFの回復、自己資本比率の推移を確認する。分からないこと：減益のうち医療費・投資損益・買収寄与の内訳はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Elevance Health 2025年12月期 Form 10-K（SEC EDGAR、2026-02-06提出、一次資料）",
+     "date": "2026-02-06",
+     "url": "https://www.sec.gov/Archives/edgar/data/1156039/0001156039-26-000013-index.html"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9931,18 +10100,57 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "199.1 十億米ドル",
+    "netIncome": "5.7 十億米ドル",
+    "operatingCF": "4.3 十億米ドル",
+    "equityRatio": "36.1%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 171.34,
+     "netIncome": 5.987,
+     "equityRatio": 36.1,
+     "operatingCF": 8.061
+    },
+    {
+     "period": "FY2024",
+     "revenue": 177.011,
+     "netIncome": 5.98,
+     "equityRatio": 35.4,
+     "operatingCF": 5.808
+    },
+    {
+     "period": "FY2025",
+     "revenue": 199.125,
+     "netIncome": 5.662,
+     "equityRatio": 36.1,
+     "operatingCF": 4.29
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略した。代替表示として、営業利益ではない税引前利益はFY2023 7.715十億米ドル、FY2024 7.904十億米ドル、FY2025 6.710十億米ドルである。売上高は投資収益等を含むTotal revenues（総収益）で、営業収益（Total operating revenue）はFY2023 170.209十億米ドル、FY2024 175.204十億米ドル、FY2025 197.584十億米ドルである。純利益はShareholders' net incomeである。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0151",
    "name": "Mondelez International",
    "code": "MDLZ",
    "group": "生活必需品",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは生活必需品、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "チョコレート、ビスケット等のスナック食品を世界で販売する食品企業である（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：売上高はFY2023の360.2億ドルからFY2025に385.4億ドルへ増えたが、営業利益はFY2024の63.5億ドルからFY2025に35.5億ドルへ大きく減り、営業利益率は17.4%から9.2%へ下がった。純利益は24.5億ドル、営業CFは45.1億ドル、自己資本比率は36.1%となった。理由：FY2025は増収と大幅な減益が同時に起きており、原材料価格や一過性費用の影響が考えられるが、要因の内訳はこの集計だけでは断定しない。営業CFは利益の減少ほどには下がっていない。背景・世界情勢：カカオ等の原材料価格、為替、消費動向の影響を受けやすい。次に見る点：営業利益率の回復の有無、営業CFの水準、自己資本比率の推移を確認する。分からないこと：減益のうち原材料・価格・一過性項目の寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Mondelez International 2025年12月期 Form 10-K（SEC EDGAR、2026-02-04提出、一次資料）",
+     "date": "2026-02-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/1103982/000162828026005345/0001628280-26-005345-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9953,18 +10161,70 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "38.5 十億米ドル",
+    "netIncome": "2.5 十億米ドル",
+    "operatingCF": "4.5 十億米ドル",
+    "operatingProfit": "3.5 十億米ドル",
+    "operatingMargin": "9.2%",
+    "equityRatio": "36.1%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 36.016,
+     "operatingProfit": 5.502,
+     "operatingMargin": 15.3,
+     "netIncome": 4.959,
+     "equityRatio": 39.7,
+     "operatingCF": 4.714
+    },
+    {
+     "period": "FY2024",
+     "revenue": 36.441,
+     "operatingProfit": 6.345,
+     "operatingMargin": 17.4,
+     "netIncome": 4.611,
+     "equityRatio": 39.3,
+     "operatingCF": 4.91
+    },
+    {
+     "period": "FY2025",
+     "revenue": 38.537,
+     "operatingProfit": 3.548,
+     "operatingMargin": 9.2,
+     "netIncome": 2.451,
+     "equityRatio": 36.1,
+     "operatingCF": 4.514
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。売上高はNet revenues、純利益はMondelez International帰属純利益である。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0152",
    "name": "Adobe",
    "code": "ADBE",
    "group": "情報技術",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは情報技術、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "Creative Cloud、Document Cloud、Experience Cloud等のソフトウェアとクラウドサービスを提供する企業である（事業内容はForm 10-K Item 1相当）。決算期は11月末近辺で、FY2026（2026年11月27日終了）は2026年12月9日に決算発表済みのため、直近3期はFY2024・FY2025・FY2026である。",
+   "commentary": "数字：売上高はFY2024の215.1億ドルからFY2026に266.4億ドルへ増え、営業利益は67.4億ドルから94.3億ドルへ増えた。営業利益率はFY2025の36.6%からFY2026に35.4%へ小幅に下がった。純利益は72.9億ドル、営業CFは104.5億ドル、自己資本比率は39.2%となった。理由：増収と営業利益の増加が続く一方、自己資本比率はFY2024の46.7%から下がっており、自社株買い等の資本政策の影響が考えられるが、内訳の断定はしない。背景・世界情勢：企業のIT投資、生成AI関連の競争環境、為替の影響を受けやすい。次に見る点：売上成長と営業利益率、営業CFの水準、自己資本比率の推移を確認する。分からないこと：増収のうち製品群別の寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Adobe FY2026決算発表 Form 8-K（SEC EDGAR、2026-12-09提出、一次資料）",
+     "date": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/0000796343-26-000177-index.html"
+    },
+    {
+     "title": "Adobe 2025年11月期 Form 10-K（SEC EDGAR、2026-01-15提出、一次資料）",
+     "date": "2026-01-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9975,18 +10235,65 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "11月末近辺",
+   "latestPeriod": "FY2026（2026年11月期）",
+   "metrics": {
+    "revenue": "26.6 十億米ドル",
+    "netIncome": "7.3 十億米ドル",
+    "operatingCF": "10.5 十億米ドル",
+    "operatingProfit": "9.4 十億米ドル",
+    "operatingMargin": "35.4%",
+    "equityRatio": "39.2%"
+   },
+   "history": [
+    {
+     "period": "FY2024",
+     "revenue": 21.505,
+     "operatingProfit": 6.741,
+     "operatingMargin": 31.4,
+     "netIncome": 5.56,
+     "equityRatio": 46.7,
+     "operatingCF": 8.056
+    },
+    {
+     "period": "FY2025",
+     "revenue": 23.769,
+     "operatingProfit": 8.706,
+     "operatingMargin": 36.6,
+     "netIncome": 7.13,
+     "equityRatio": 39.4,
+     "operatingCF": 10.031
+    },
+    {
+     "period": "FY2026",
+     "revenue": 26.642,
+     "operatingProfit": 9.428,
+     "operatingMargin": 35.4,
+     "netIncome": 7.293,
+     "equityRatio": 39.2,
+     "operatingCF": 10.45
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-KおよびFY2026決算発表（Form 8-K、SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。FY2026は2026年11月27日終了で2026年12月9日に決算発表済みのためFY2024・FY2025・FY2026を採用した。FY2026数値は未監査の決算発表値で、後日提出されるForm 10-Kで変わる可能性がある。FY2026営業CFは決算発表で104.5億ドルと表示された額に基づく。純利益は連結純利益である。FY2024末の総資産・株主資本はFY2025 Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0153",
    "name": "Northrop Grumman",
    "code": "NOC",
    "group": "資本財",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは資本財、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "航空宇宙・防衛分野で、航空機、宇宙システム、防衛システム等を手がける企業である（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：売上高はFY2023の392.9億ドルからFY2025に419.5億ドルへ増え、営業利益は25.4億ドルから45.1億ドルへ、営業利益率は6.5%から10.8%へ上がった。純利益は41.8億ドル、営業CFは47.6億ドル、自己資本比率は32.5%となった。理由：利益率の改善はFY2024に大きく進み、FY2025はその水準を保った形であり、FY2023の利益水準が低かった要因の内訳はこの集計だけでは断定しない。背景・世界情勢：米国防衛予算と大型プログラムの進捗、コスト管理の影響を受けやすい。次に見る点：売上成長と営業利益率の維持、営業CFの水準、自己資本比率の推移を確認する。分からないこと：増益のうち事業部門・プログラム別の寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Northrop Grumman 2025年12月期 Form 10-K（SEC EDGAR、2026-01-27提出、一次資料）",
+     "date": "2026-01-27",
+     "url": "https://www.sec.gov/Archives/edgar/data/1133421/000113342126000003/0001133421-26-000003-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -9997,18 +10304,65 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "42.0 十億米ドル",
+    "netIncome": "4.2 十億米ドル",
+    "operatingCF": "4.8 十億米ドル",
+    "operatingProfit": "4.5 十億米ドル",
+    "operatingMargin": "10.8%",
+    "equityRatio": "32.5%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 39.29,
+     "operatingProfit": 2.537,
+     "operatingMargin": 6.5,
+     "netIncome": 2.056,
+     "equityRatio": 31.8,
+     "operatingCF": 3.875
+    },
+    {
+     "period": "FY2024",
+     "revenue": 41.033,
+     "operatingProfit": 4.37,
+     "operatingMargin": 10.7,
+     "netIncome": 4.174,
+     "equityRatio": 31.0,
+     "operatingCF": 4.388
+    },
+    {
+     "period": "FY2025",
+     "revenue": 41.954,
+     "operatingProfit": 4.511,
+     "operatingMargin": 10.8,
+     "netIncome": 4.182,
+     "equityRatio": 32.5,
+     "operatingCF": 4.757
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。売上高はSales、純利益は連結純利益である。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0154",
    "name": "PNC Financial Services",
    "code": "PNC",
    "group": "金融",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは金融、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "米国で銀行業務、資産管理、住宅ローン等を営む銀行持株会社である。銀行業態のため連結損益計算書に営業利益の小計表示がなく、営業利益・営業利益率は省略する（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。",
+   "commentary": "数字：営業利益の小計表示がないため営業利益は省略し、代替として営業利益ではない税引前利益を示すと、FY2023の67.4億ドルからFY2025に84.9億ドルへ増えた。総収益は214.9億ドルから231.0億ドルへ増え、帰属純利益は55.8億ドルから69.4億ドルへ増えた。営業CFは101.1億ドルから43.8億ドルへ下がり、自己資本比率は10.6%となった。理由：FY2025は増収と税引前利益の増加が重なった。銀行の営業CFは貸出・預金等の動きで振れやすいため、利益の推移と分けて見る必要がある。背景・世界情勢：金利水準と利ざや、信用コスト、預金動向の影響を受けやすい。次に見る点：純金利収入と非金利収入、信用損失引当、自己資本比率の推移を確認する。分からないこと：増益のうち金利・手数料・信用コストの寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "PNC Financial Services 2025年12月期 Form 10-K（SEC EDGAR、2026-02-20提出、一次資料）",
+     "date": "2026-02-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/0000713676-26-000020-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -10019,18 +10373,57 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "23.1 十億米ドル",
+    "netIncome": "6.9 十億米ドル",
+    "operatingCF": "4.4 十億米ドル",
+    "equityRatio": "10.6%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 21.49,
+     "netIncome": 5.578,
+     "equityRatio": 9.1,
+     "operatingCF": 10.111
+    },
+    {
+     "period": "FY2024",
+     "revenue": 21.555,
+     "netIncome": 5.889,
+     "equityRatio": 9.7,
+     "operatingCF": 7.88
+    },
+    {
+     "period": "FY2025",
+     "revenue": 23.099,
+     "netIncome": 6.936,
+     "equityRatio": 10.6,
+     "operatingCF": 4.384
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。連結損益計算書に営業利益の小計表示がないため、営業利益・営業利益率は省略した。代替表示として、営業利益ではない税引前利益はFY2023 6.736十億米ドル、FY2024 7.242十億米ドル、FY2025 8.486十億米ドルである。売上高はTotal revenue、純利益は非支配持分控除後・優先配当控除前の親会社帰属純利益である（普通株主帰属純利益はFY2023 5.153十億米ドル、FY2024 5.529十億米ドル、FY2025 6.619十億米ドル）。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0155",
    "name": "Hilton Worldwide",
    "code": "HLT",
    "group": "一般消費財",
-   "status": "registered",
-   "overview": "S&P500構成銘柄。GICSセクターは一般消費財、構成比率は約0.12%（2026-12-21時点の代替リストによる）。決算データは未登録。",
-   "commentary": "未分析。構成比率の高い企業から順に、10-K等の開示で確認できた過去3期分の決算を登録していく。",
-   "nextCheck": "10-K等で過去3期分の売上高・営業利益・当期利益・営業CF・自己資本比率を確認して登録する。",
+   "status": "analyzed",
+   "overview": "Hilton、Waldorf Astoria、Conrad等のブランドでホテルの運営・フランチャイズを営む企業である（事業内容はForm 10-K Item 1相当）。決算期は12月末で、直近期は2025年12月期。株主資本は欠損（マイナス）である。",
+   "commentary": "数字：売上高はFY2023の102.4億ドルからFY2025に120.4億ドルへ増え、営業利益は22.3億ドルから26.9億ドルへ、営業利益率は21.7%から22.4%へ上がった。純利益は14.6億ドル、営業CFは21.3億ドルとなった。一方、自己資本比率はマイナス15.3%からマイナス32.1%へ下がり、株主資本の欠損が拡大した。理由：利益と営業CFが出ていても自己資本の欠損が広がっており、自社株買い等の株主還元が利益の蓄積を上回っている形とみられるが、内訳の断定はしない。背景・世界情勢：旅行需要、客室単価と稼働率、金利水準の影響を受けやすい。次に見る点：売上成長と営業利益率、負債と自己資本の欠損幅、営業CFの水準を確認する。分からないこと：増収のうち客室単価・稼働率・新規開業の寄与はこの集計だけでは分からない。",
+   "nextCheck": "次期10-Kで売上高・営業利益率（省略した社は純利益）・営業CF・自己資本比率の推移を確認する。",
    "sources": [
+    {
+     "title": "Hilton Worldwide 2025年12月期 Form 10-K（SEC EDGAR、2026-02-11提出、一次資料）",
+     "date": "2026-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/0001585689-26-000007-index.htm"
+    },
     {
      "title": "us500.com「S&P 500 Companies By Sector」（構成銘柄・セクター・構成比率の代替リスト、S&P DJI公式リスト取得不可のため）",
      "date": "2026-12-21",
@@ -10041,7 +10434,49 @@
      "date": "2026-12-19",
      "url": "https://datahub.io/core/s-and-p-500-companies/_r/-/data/constituents.csv"
     }
-   ]
+   ],
+   "accounting": "米国基準",
+   "fiscalYearEnd": "12月末",
+   "latestPeriod": "FY2025（2025年12月期）",
+   "metrics": {
+    "revenue": "12.0 十億米ドル",
+    "netIncome": "1.5 十億米ドル",
+    "operatingCF": "2.1 十億米ドル",
+    "operatingProfit": "2.7 十億米ドル",
+    "operatingMargin": "22.4%",
+    "equityRatio": "-32.1%"
+   },
+   "history": [
+    {
+     "period": "FY2023",
+     "revenue": 10.235,
+     "operatingProfit": 2.225,
+     "operatingMargin": 21.7,
+     "netIncome": 1.141,
+     "equityRatio": -15.3,
+     "operatingCF": 1.946
+    },
+    {
+     "period": "FY2024",
+     "revenue": 11.174,
+     "operatingProfit": 2.37,
+     "operatingMargin": 21.2,
+     "netIncome": 1.535,
+     "equityRatio": -22.6,
+     "operatingCF": 2.013
+    },
+    {
+     "period": "FY2025",
+     "revenue": 12.039,
+     "operatingProfit": 2.693,
+     "operatingMargin": 22.4,
+     "netIncome": 1.457,
+     "equityRatio": -32.1,
+     "operatingCF": 2.129
+    }
+   ],
+   "historyUnit": "十億米ドル",
+   "dataNote": "数値はForm 10-K（SEC EDGAR）の表示額を十億米ドル（小数第3位まで）に換算した。自己資本比率は親会社株主資本÷総資産×100で算出。確認日2026-12-30。株価予想は含まない。売上高はTotal revenues、純利益はHilton株主帰属純利益である。株主資本は3期とも欠損（マイナス）のため自己資本比率もマイナスとなる。初年度の総資産・株主資本は前年Form 10-Kの比較貸借対照表で確認した。"
   },
   {
    "id": "sp500-0156",
