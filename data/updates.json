@@ -4,6 +4,12 @@
    "date": "2026-12-31",
    "companyId": "",
    "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Intuit、Freeport-McMoRan、Kinder Morgan、Honeywell International、Arthur J. Gallagher、General Motors、Simon Property Group、Norfolk Southern、FedEx、TransDigm Group）に過去3期データと解説を登録し分析済みにした。Honeywell InternationalはFY2025 Form 10-K表示で統一しAdvanced Materials分離を注記、FedExはFY2026 Form 10-K表示で統一しFedEx Freight分離と決算期変更を注記した。"
+  },
+  {
+   "date": "2026-12-31",
+   "companyId": "",
+   "companyName": "",
    "summary": "S&P500構成比率順の未分析次10社（Travelers Companies、Illinois Tool Works、Colgate-Palmolive、Target、Monolithic Power Systems、DoorDash、Republic Services、Vertiv、Datadog、EOG Resources）に過去3期データと解説を登録し分析済みにした。Monolithic Power Systemsは2024年期の繰延税金に関する再表示後の数値を使用し、Targetは52週・53週の違いを注記した。"
   },
   {
