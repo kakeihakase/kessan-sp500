@@ -1,6 +1,18 @@
 {
  "updates": [
   {
+   "date": "2027-01-02",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（Robinhood Markets、Targa Resources、Digital Realty Trust、Boston Scientific、Air Products and Chemicals、Hewlett Packard Enterprise、Allstate、Ross Stores、Kimberly-Clark、Bloom Energy）に過去3期データと解説を登録し分析済みにした。Robinhood MarketsとAllstateは営業利益の小計表示がないため省略して税引前利益を代替指標として明記し、Air Products and Chemicalsは9月期、Hewlett Packard Enterpriseは10月期である。"
+  },
+  {
+   "date": "2027-01-01",
+   "companyId": "",
+   "companyName": "",
+   "summary": "S&P500構成比率順の未分析次10社（O'Reilly Automotive、NXP Semiconductors、United Rentals、Aon、American Electric Power、Apollo Global Management、Cigna Group、Cencora、W.W. Grainger、SLB）に過去3期データと解説を登録し分析済みにした。Apollo Global ManagementとSLBは営業利益の小計表示がないため省略して税引前利益を代替指標として明記し、Cencoraは9月期、O'Reilly Automotiveは株主資本マイナスのため自己資本比率もマイナス表示とした。"
+  },
+  {
    "date": "2026-12-31",
    "companyId": "",
    "companyName": "",
